@@ -1,0 +1,10 @@
+{
+  "name": "FreeFlow India – Barrier-Free Toll System",
+  "description": "Academic prototype for Multi-Lane Free Flow (MLFF) toll collection integrating FASTag RFID, ANPR computer vision, identity matching, dynamic toll engine, exception queue, and analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
